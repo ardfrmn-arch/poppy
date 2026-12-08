@@ -1,0 +1,6 @@
+{
+  "name": "NutriPop — Pendamping Diet Personal Poppy",
+  "description": "Aplikasi web mobile-first pendamping diet personal untuk Poppy dengan katalog 40+ menu lokal Indonesia, simulator defisit kalori, tracker harian, dan asisten gizi AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
